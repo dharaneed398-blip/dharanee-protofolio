@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dharaneedharan A | AI & Data Science Student</title>
+  <meta name="description" content="Portfolio of Dharaneedharan A, first-year AI & Data Science student at KPR Institute of Engineering and Technology.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="top"><div class="wrap">
+    <span>dharaneed398@gmail.com</span><span>+91 70100 56869</span><span>Coimbatore, Tamil Nadu</span>
+  </div></div>
+
+  <header class="bar"><div class="wrap">
+    <a class="brand" href="#home">Dharaneedharan<span>A</span></a>
+    <nav class="nav" aria-label="Pages">
+      <a href="#home" data-r="home">Home</a>
+      <a href="#about" data-r="about">About</a>
+      <a href="#certificates" data-r="certificates">Certificates</a>
+      <a href="#projects" data-r="projects">Projects</a>
+      <a href="#contact" data-r="contact">Contact</a>
+    </nav>
+  </div></header>
+
+  <main>
+    <!-- HOME -->
+    <section class="view on" id="v-home">
+      <div class="hero"><div class="wrap hero-in">
+        <div class="hero-text">
+          <p class="chip">First-year AI &amp; Data Science student at KPRIET</p>
+          <h1>Hi, I’m Dharaneedharan A</h1>
+          <p class="sub">I build IoT and web projects, and I’m working towards becoming a Data Scientist.</p>
+          <div class="cta">
+            <a class="btn y" href="#projects">See my projects</a>
+            <a class="btn o" href="#certificates">My certificates</a>
+          </div>
+        </div>
+        <img class="hero-photo" src="photo.jpg" alt="Dharaneedharan A in a black suit and navy tie">
+      </div></div>
+
+      <div class="wrap tiles">
+        <a class="tile" style="--c:#f2a900" href="Dharaneedharan_A_Resume.pdf" download data-resume>
+          <span class="ic">📄</span><h3>Resume</h3><p>My one-page resume as a PDF.</p><b>Download resume</b>
+        </a>
+        <a class="tile" style="--c:#1565c0" href="#about">
+          <span class="ic">🙋</span><h3>About</h3><p>Who I am, my education and skills.</p><b>Read more</b>
+        </a>
+        <a class="tile" style="--c:#8a4fe0" href="#certificates">
+          <span class="ic">🏅</span><h3>Certificates</h3><p><span id="cert-count">24</span> certificates, hackathons and workshops.</p><b>View all</b>
+        </a>
+        <a class="tile" style="--c:#e4457a" href="#projects">
+          <span class="ic">🚀</span><h3>Projects</h3><p>IoT and AI projects with live links.</p><b>Open projects</b>
+        </a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="view" id="v-about">
+      <div class="ph"><div class="wrap"><h2>About me</h2><p>Student, builder and learner.</p></div></div>
+      <div class="wrap page">
+        <div class="sec about-top">
+          <img src="photo.jpg" alt="Dharaneedharan A">
+          <p>I’m a first-year Artificial Intelligence and Data Science student at KPR Institute of Engineering and Technology, Coimbatore. I enjoy learning new technologies, building real-world projects, joining hackathons and improving my problem-solving. My goal is to become a Data Scientist.</p>
+        </div>
+
+        <div class="sec" style="--c:#1565c0">
+          <h3>Quick facts</h3>
+          <div class="facts">
+            <div class="fact" style="--c:#1565c0"><b>Education</b>Undergraduate, AI &amp; Data Science, first year, KPRIET</div>
+            <div class="fact" style="--c:#12a37f"><b>From</b>Trichy, Tamil Nadu</div>
+            <div class="fact" style="--c:#f2a900"><b>Languages</b>Tamil, English</div>
+            <div class="fact" style="--c:#e4457a"><b>NCC</b>Selected for the NCC Navy Wing</div>
+            <div class="fact" style="--c:#8a4fe0"><b>Interests</b>AI, Machine Learning, Data Science, IoT, Full Stack Development</div>
+          </div>
+        </div>
+
+        <div class="sec" style="--c:#f2781f" id="skills">
+          <h3>Skills</h3>
+          <p class="hint">Tap any skill to see what it is and where I use it.</p>
+          <div class="filters" id="filters" role="group" aria-label="Filter skills"></div>
+          <div class="skill-grid" id="skill-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section class="view" id="v-certificates">
+      <div class="ph"><div class="wrap"><h2>Certificates</h2><p>Courses, hackathons, workshops and community work. Tap a card to open it.</p></div></div>
+      <div class="wrap page">
+        <div class="filters" id="cert-filters" role="group" aria-label="Filter certificates"></div>
+        <div class="cgrid" id="cert-grid"></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="view" id="v-projects">
+      <div class="ph"><div class="wrap"><h2>Projects</h2><p>Tap “Open live project” to see the deployed site.</p></div></div>
+      <div class="wrap page"><div class="pgrid">
+
+        <article class="proj" style="--c:#f2a900;--c2:#1565c0">
+          <div class="thumb"><img src="examprep.jpg" alt="ExamPrep Hub home page"></div>
+          <div class="proj-b">
+            <h3>ExamPrep Hub</h3>
+            <p>A competitive exam preparation platform with practice questions and previous-year papers, using Firebase for sign-in and data.</p>
+            <div class="tags"><span>Web</span><span>Firebase</span></div>
+            <a class="btn b" href="https://examprep-hub-1-c867c6cf9-dharanee.vercel.app/" target="_blank" rel="noopener">Open live project</a>
+          </div>
+        </article>
+
+        <article class="proj" style="--c:#12a37f;--c2:#0a2540">
+          <div class="thumb">🗺️</div>
+          <div class="proj-b">
+            <h3>NER-Connect AI: Smart Logistics and Accessibility Platform</h3>
+            <p>An AI-based logistics and accessibility platform for the North Eastern Region with GPS-based tracking. Presented at the SIH 2026 internal hackathon (problem statement SIH26002).</p>
+            <div class="tags"><span>AI</span><span>Logistics</span><span>GPS</span></div>
+            <a class="btn b" href="https://remarkable-hamster-3d46ca.netlify.app/" target="_blank" rel="noopener">Open live project</a>
+          </div>
+        </article>
+
+        <article class="proj" style="--c:#e4457a;--c2:#0a2540">
+          <div class="thumb">🚜</div>
+          <div class="proj-b">
+            <h3>Smart Agro Motor</h3>
+            <p>An IoT system to monitor, control and protect a borewell motor, built for smart agriculture.</p>
+            <div class="tags"><span>IoT</span><span>ESP32</span><span>Agriculture</span></div>
+            <a class="btn b" href="https://project-axn1oxfqc-dharanee.vercel.app" target="_blank" rel="noopener">Open live project</a>
+          </div>
+        </article>
+
+        <article class="proj" style="--c:#8a4fe0;--c2:#0a2540">
+          <div class="thumb">💡</div>
+          <div class="proj-b">
+            <h3>Smart Classroom Power Saver</h3>
+            <p>Lights and fans switch on only when the room is occupied, using ESP32, IR and PIR sensors and relay modules. Try the demo.</p>
+            <div class="tags"><span>IoT</span><span>ESP32</span><span>PIR</span></div>
+            <div class="demo" id="demo" data-state="off">
+              <div class="demo-room" aria-hidden="true">
+                <div class="lamp"></div>
+                <div class="fan"><span></span><span></span><span></span></div>
+              </div>
+              <div class="demo-side">
+                <p class="demo-status" id="demo-status" aria-live="polite">Room is empty. Lights and fan are off.</p>
+                <button type="button" id="demo-btn" aria-pressed="false">Someone enters the room</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div></div>
+    </section>
+  </main>
+
+  <footer class="foot" id="contact"><div class="wrap">
+    <div>
+      <h3>Let’s connect</h3>
+      <p><a href="mailto:dharaneed398@gmail.com">dharaneed398@gmail.com</a></p>
+      <p><a href="tel:+917010056869">+91 70100 56869</a></p>
+      <p>&copy; <span id="year">2026</span> Dharaneedharan A</p>
+    </div>
+    <a id="wa-share" class="btn wa" href="https://wa.me/" target="_blank" rel="noopener">Share on WhatsApp</a>
+  </div></footer>
+
+  <dialog class="skill-dialog" id="skill-dialog" aria-labelledby="sd-title">
+    <div class="sd-bar" id="sd-bar"></div>
+    <button type="button" class="sd-close" id="sd-close" aria-label="Close">&times;</button>
+    <p class="sd-cat" id="sd-cat"></p>
+    <h3 id="sd-title"></h3>
+    <p class="sd-level" id="sd-level"></p>
+    <h4>What it is</h4>
+    <p id="sd-what"></p>
+    <h4>Where I use it</h4>
+    <p id="sd-use"></p>
+  </dialog>
+
+  <dialog class="cert-dialog" id="cert-dialog" aria-labelledby="cd-title">
+    <button type="button" class="sd-close" id="cd-close" aria-label="Close">&times;</button>
+    <img id="cd-img" alt="">
+    <div class="cd-info">
+      <h3 id="cd-title"></h3>
+      <p id="cd-meta"></p>
+      <a class="btn y" id="cd-dl" href="#" download>Download</a>
+      <a class="btn b" id="cd-verify" href="#" target="_blank" rel="noopener" hidden>Verify online</a>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
